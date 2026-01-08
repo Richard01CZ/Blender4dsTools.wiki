@@ -2,6 +2,7 @@
 To create an LOD (Level-Of-Detail) model, you need to follow these simple rules:
 * Follow hierarchy
   * LOD meshes need to be a child of the Parent Full Detail Mesh
+  * LOD mesh name hierarchy doesn't need to be followed, you can have object_lod2 above object_lod1 with no problem, just follow the other rules
 * Name correctly
   * LODs need to have the full case-correct name of the Parent Full Detail Mesh followed by _lod<index number>
   * The hirher the <index number> is, the lower resolution should the mesh be.
