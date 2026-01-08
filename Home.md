@@ -2,10 +2,10 @@
 To create an LOD (Level-Of-Detail) model, you need to follow these simple rules:
 * Follow hierarchy
   * LOD meshes need to be a child of the Parent Full Detail Mesh
-  * LOD mesh name hierarchy doesn't need to be followed, you can have object_lod2 above object_lod1 with no problem, just follow the other rules
 * Name correctly
   * LODs need to have the full case-correct name of the Parent Full Detail Mesh followed by _lod<index number>
   * The hirher the <index number> is, the lower resolution should the mesh be.
+  * LOD mesh name hierarchy doesn't need to be followed, you can have object_lod2 above object_lod1 with no problem, just follow the other rules
 * Set LOD Fade-in distance
   * The Very Last LOD (zadek_LOD2) MUST have the distance set to 0! (If Mesh has no LODs, set value to 0)
   * The distances need be from Lowest value for Full Detail mesh (zadek) and the Highest value for the last LOD (zadek_lod1) (except the Very Last)
