@@ -15,4 +15,6 @@ To create an LOD (Level-Of-Detail) model, you need to follow these simple rules:
 
 To set an LOD Fade-In distance, you need to select the LOD and then go into Object Properties, in there you will see a dropdown panel called "4ds Object Properties", at the very bottom you can see the LOD settings.
 
+*WIP*
+
 <img width="397" height="60" alt="LOD_Settings" src="https://github.com/user-attachments/assets/a63f609c-222f-4f71-b5ab-35c509d490ee" />
