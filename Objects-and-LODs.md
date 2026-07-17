@@ -10,6 +10,8 @@ A **Visual ▸ Object** is the standard static mesh — walls, props, furniture,
 
 The panel then shows these blocks:
 
+<img align="right" width="300" src="https://raw.githubusercontent.com/Richard01CZ/Mafia4Blender_4ds/main/images/object_panel.png" alt="The 4DS Object Properties panel">
+
 | Block | Purpose |
 |---|---|
 | **Rendering Flags** | Per-object render behavior (hide mesh, no shading…) — see [[Flags Reference]] |
@@ -17,6 +19,8 @@ The panel then shows these blocks:
 | **Node Culling Flags** | Enabled / cast shadow / hierarchy — see [[Flags Reference]] |
 | **Level Of Detail** | The LOD **Fade Distance** for this mesh (see below) |
 | **User Props** | Free-text string stored with the frame (used by game scripts/tools) |
+
+<br clear="all">
 
 ## LOD Creation
 

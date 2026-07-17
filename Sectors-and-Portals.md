@@ -4,6 +4,9 @@
 
 In the viewport, sectors display as **cyan wireframes** and portals as **purple wireframes**.
 
+![Clark's Motel with its interior sectors shown as cyan wireframes](https://raw.githubusercontent.com/Richard01CZ/Mafia4Blender_4ds/main/images/scene.jpg)
+*Clark's Motel — the cyan wireframes are its interior sectors.*
+
 ## Creating a sector
 
 1. Model a mesh that encloses the interior space.

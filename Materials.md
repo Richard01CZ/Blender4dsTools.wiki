@@ -2,6 +2,9 @@
 
 LS3D materials are edited in **Material Properties ▸ 4DS Material Properties**. This panel is the *only* place you should edit game materials — it drives both the exported data and an automatically generated shader node tree used for the viewport preview.
 
+![A skinned custom character textured through the 4DS Material Properties panel](https://raw.githubusercontent.com/Richard01CZ/Mafia4Blender_4ds/main/images/textured_model_material_panel.jpg)
+*A custom skinned character, textured entirely through the 4DS Material Properties panel.*
+
 > [!WARNING]
 > The add-on rebuilds the material's node tree (nodes labeled `LS3D_*`) whenever you change a texture or flag. **Don't edit the generated nodes by hand** — your changes will be overwritten and are not exported. Always use the panel.
 
